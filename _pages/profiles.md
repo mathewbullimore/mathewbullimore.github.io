@@ -1,4 +1,5 @@
 ---
+published: false # hidden until drafted
 layout: profiles
 permalink: /people/
 title: people

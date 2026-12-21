@@ -1,4 +1,5 @@
 ---
+published: false # hidden until drafted
 layout: cv
 permalink: /cv/
 title: CV
