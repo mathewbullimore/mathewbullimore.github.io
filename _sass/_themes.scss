@@ -1,4 +1,4 @@
-// Local override of al_folio_core 1.0.15 _sass/_themes.scss: only the theme colours changed (Durham purple).
+// Local override of al_folio_core 1.0.15 _sass/_themes.scss: only the theme colours changed (navy).
 /*******************************************************************************
  * Themes
  ******************************************************************************/
@@ -11,8 +11,8 @@
   --global-code-bg-color: #{v.$code-bg-color-light};
   --global-text-color: #{v.$black-color};
   --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #68246d; // Durham purple
-  --global-hover-color: #68246d;
+  --global-theme-color: #1f3a5f; // navy, as on the CV
+  --global-hover-color: #1f3a5f;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-dark};
   --global-footer-text-color: #{v.$grey-color-light};
@@ -81,8 +81,8 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{v.$code-bg-color-dark};
   --global-text-color: #{v.$grey-color-light};
   --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #c9a3d6; // Durham purple, lightened for dark mode
-  --global-hover-color: #c9a3d6;
+  --global-theme-color: #8fb3de; // navy, lightened for dark mode
+  --global-hover-color: #8fb3de;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-light};
   --global-footer-text-color: #{v.$grey-color-dark};
