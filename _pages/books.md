@@ -1,4 +1,5 @@
 ---
+published: false # hidden until drafted
 layout: book-shelf
 title: bookshelf
 permalink: /books/
